@@ -46,8 +46,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AppLovinSDK",
-            url: "https://artifacts.applovin.com/ios/com/applovin/applovin-sdk/AppLovinSDK-13.7.1.xcframework.zip",
-            checksum: "ab8487cd0506da4d9b48c8f38b8e1186937a1308377973eb252f0f4d6bab30c8"
+            url: "https://artifacts.applovin.com/ios/com/applovin/applovin-sdk/AppLovinSDK-13.7.2.xcframework.zip",
+            checksum: "59da5102bb8bae396b20b95b0f4b5e0a8df0affa635af722794299414ba13d50"
         )
     ]
 )
